@@ -1,7 +1,8 @@
 # Raynaud's Phenomenon — Rheumatologist Visit Checklist
 
 > Educational self-tracking worksheet for a clinical consultation (not a diagnosis).
-> Interactive browser version (fill & print / save as PDF): https://vasolog.pages.dev/tools/rheumatologist-checklist/
+> Interactive browser version (fill & print / save as PDF): https://vasolog.okiapps.com/tools/rheumatologist-checklist/
+> Interactive attack & trigger pattern log (PDF): https://vasolog.okiapps.com/tools/attack-trigger-log/
 
 ## Summary
 - **Date of visit:** ____________________
