@@ -5,6 +5,7 @@ Printable, one-page symptom summary templates and free offline browser tools to 
 ## Free Offline Browser Tools (Zero External Scripts, 8 Languages)
 - **Printable Rheumatologist Visit Checklist (PDF):** https://vasolog.okiapps.com/tools/rheumatologist-checklist/
 - **Interactive Raynaud's Attack, Color Phase & Trigger Pattern Log (PDF):** https://vasolog.okiapps.com/tools/attack-trigger-log/
+- **Raynaud's Triggers & Visit Prep Guides (20 Offline Checklists):** https://vasolog.okiapps.com/raynauds/
 - **Guide — What to Track in a Raynaud's Attack Diary:** https://vasolog.okiapps.com/guides/raynauds-symptom-diary/
 - **Honest Comparison (VasoLog vs Bearable & CareClinic):** https://vasolog.okiapps.com/compare/
 - **How VasoLog Works & FAQ:** https://vasolog.okiapps.com/how-it-works/
