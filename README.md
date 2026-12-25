@@ -1,3 +1,5 @@
+🌐 **English** · [日本語](README.ja.md) · [한국어](README.ko.md) · [繁體中文](README.zh-TW.md) · [العربية](README.ar.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Nederlands](README.nl.md) · [Português (BR)](README.pt-BR.md)
+
 # Raynaud's Phenomenon — Rheumatologist Visit Checklist & Attack Log Templates
 
 Printable, one-page symptom summary templates and free offline browser tools to help patients prepare for a rheumatologist, vascular specialist, or GP appointment for Raynaud's Phenomenon.
@@ -9,7 +11,7 @@ Printable, one-page symptom summary templates and free offline browser tools to 
 - **Guide — What to Track in a Raynaud's Attack Diary:** https://vasolog.okiapps.com/guides/raynauds-symptom-diary/
 - **Honest Comparison (VasoLog vs Bearable & CareClinic):** https://vasolog.okiapps.com/compare/
 - **How VasoLog Works & FAQ:** https://vasolog.okiapps.com/how-it-works/
-- **Private iPhone app (VasoLog — Raynaud's Tracker with Automatic Open-Meteo Weather & Doctor PDF):** https://apps.apple.com/app/id6772082324
+- **Private iPhone app (VasoLog — Raynaud's Tracker with Automatic Open-Meteo Weather & Doctor PDF):** https://apps.apple.com/app/id6772082324?pt=128875023&ct=github-vasolog-en&mt=8
 
 ## Available Languages (8 Indexed Languages on vasolog.okiapps.com)
 
